@@ -1,16 +1,21 @@
-## Hi there 👋
+# Guilherme Cardoso dos Reis
 
-<!--
-**guilhermedosreis06/guilhermedosreis06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas**, atualmente no **3º semestre**, com interesse em **desenvolvimento backend**.
 
-Here are some ideas to get you started:
+Possuo conhecimentos em **PHP, MySQL, HTML e SQL**, adquiridos por meio de estudos acadêmicos e prática contínua. Tenho familiaridade com lógica de programação, estruturação de aplicações web e integração com banco de dados relacionais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Busco uma oportunidade de **estágio em desenvolvimento de software**, onde eu possa aprender na prática, evoluir tecnicamente e contribuir com responsabilidade, comprometimento e vontade de aprender.
+
+## Competências Técnicas
+- PHP  
+- MySQL  
+- SQL  
+- HTML  
+- Git e GitHub  
+
+## Perfil Profissional
+Sou uma pessoa dedicada, organizada e aberta a feedbacks. Valorizo o aprendizado constante, o trabalho em equipe e o desenvolvimento gradual de habilidades técnicas e profissionais.
+
+📫 **Contato**
+- GitHub: @guilhermedosreis06  
+- LinkedIn: linkedin.com/in/guilhermedosreis06
